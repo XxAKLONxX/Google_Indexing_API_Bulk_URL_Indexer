@@ -1,0 +1,14 @@
+# ============================================================
+# URLs TO INDEX - One URL per line
+# ============================================================
+# Supports: Full URLs starting with http:// or https://
+# Lines starting with # are ignored
+#
+# You can also use a .csv or .xlsx file instead
+# Just provide the path when prompted in the menu
+# ============================================================
+
+# Example (remove # and replace with your URLs):
+# https://www.pinet-industrie.com/en/products/hinges
+# https://www.pinet-industrie.com/en/products/locks
+# https://www.pinet-industrie.com/fr/produits/charnieres
